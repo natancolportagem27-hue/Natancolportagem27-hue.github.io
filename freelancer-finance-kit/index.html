@@ -39,6 +39,12 @@
 
     html { scroll-behavior: smooth; }
 
+    section[id],
+    footer[id],
+    #privacy {
+      scroll-margin-top: calc(var(--header) + 0.85rem);
+    }
+
     body {
       margin: 0;
       font-family: "Segoe UI", "Helvetica Neue", system-ui, sans-serif;
@@ -707,9 +713,12 @@
     }
 
     .price-xl small {
+      display: inline-block;
+      margin-left: 0.4rem;
       font-size: 0.95rem;
       color: #c9c2b6;
       font-weight: 600;
+      letter-spacing: 0;
     }
 
     .checkout-box {
@@ -831,7 +840,9 @@
 
       .sticky-cta {
         display: flex;
-        position: sticky;
+        position: fixed;
+        left: 0;
+        right: 0;
         bottom: 0;
         z-index: 40;
         padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom));
@@ -842,7 +853,9 @@
 
       .sticky-cta .btn { width: 100%; }
 
-      body { padding-bottom: 0.2rem; }
+      body { padding-bottom: 5.6rem; }
+
+      .hero { padding-bottom: 1.4rem; }
     }
   </style>
 </head>
