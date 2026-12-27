@@ -1,0 +1,1237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Freelancer Finance &amp; Tax Kit (2026 Edition) · $16 One-Time</title>
+  <meta name="description" content="Track freelance cash flow, invoices, and quarterly tax reserves in Excel or Google Sheets. One-time $16 payment. Instant digital download via Hotmart.">
+  <meta name="author" content="Natan Peres de Oliveira">
+  <meta property="og:title" content="Freelancer Finance &amp; Tax Kit (2026 Edition)">
+  <meta property="og:description" content="Automated tracker plus money playbook for freelancers. $16 one-time. Instant download.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://natancolportagem27-hue.github.io/freelancer-finance-kit/">
+  <link rel="canonical" href="https://natancolportagem27-hue.github.io/freelancer-finance-kit/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --bg: #f4efe6;
+      --bg-soft: #fbf8f3;
+      --ink: #141820;
+      --muted: #5d6270;
+      --card: #ffffff;
+      --line: #e3d9cb;
+      --accent: #c45c26;
+      --accent-dark: #9a4318;
+      --forest: #1d6a58;
+      --forest-soft: #e5f3ee;
+      --dark: #12161e;
+      --dark-2: #1b2230;
+      --gold: #e8a54b;
+      --shadow: 0 20px 50px rgba(20, 24, 32, 0.08);
+      --radius: 20px;
+      --max: 1120px;
+      --header: 76px;
+    }
+
+    *,
+    *::before,
+    *::after { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Helvetica Neue", system-ui, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 500px at 10% -10%, rgba(232, 165, 75, 0.18), transparent 55%),
+        radial-gradient(900px 420px at 100% 0%, rgba(29, 106, 88, 0.12), transparent 50%),
+        var(--bg);
+      line-height: 1.6;
+    }
+
+    img, svg { max-width: 100%; display: block; }
+    a { color: inherit; }
+
+    .skip-link {
+      position: absolute;
+      left: 1rem;
+      top: -4rem;
+      background: var(--ink);
+      color: #fff;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      z-index: 100;
+    }
+    .skip-link:focus { top: 1rem; }
+
+    .wrap {
+      width: min(var(--max), calc(100% - 2rem));
+      margin-inline: auto;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(16px);
+      background: rgba(244, 239, 230, 0.86);
+      border-bottom: 1px solid rgba(227, 217, 203, 0.9);
+    }
+
+    .header-inner {
+      min-height: var(--header);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      font-weight: 750;
+      letter-spacing: -0.03em;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: var(--dark);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      font-size: 0.95rem;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 1.15rem;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .nav a:hover,
+    .nav a:focus-visible { color: var(--ink); }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      text-decoration: none;
+      border: 0;
+      border-radius: 999px;
+      padding: 0.78rem 1.15rem;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 10px 24px rgba(196, 92, 38, 0.28);
+    }
+    .btn-primary:hover { background: var(--accent-dark); }
+
+    .btn-secondary {
+      background: #fff;
+      color: var(--ink);
+      border: 1px solid var(--line);
+    }
+
+    .btn-dark {
+      background: var(--dark);
+      color: #fff;
+    }
+
+    .btn-lg {
+      padding: 0.95rem 1.4rem;
+      font-size: 1.02rem;
+    }
+
+    .menu-btn {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: #fff;
+      cursor: pointer;
+    }
+
+    .menu-btn span,
+    .menu-btn span::before,
+    .menu-btn span::after {
+      display: block;
+      width: 18px;
+      height: 2px;
+      background: var(--ink);
+      position: relative;
+      margin: 0 auto;
+    }
+
+    .menu-btn span::before,
+    .menu-btn span::after {
+      content: "";
+      position: absolute;
+      left: 0;
+    }
+    .menu-btn span::before { top: -6px; }
+    .menu-btn span::after { top: 6px; }
+
+    .hero { padding: 4.2rem 0 2rem; }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.4rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0.3rem 0.75rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--forest);
+    }
+
+    .hero h1 {
+      margin: 1rem 0 0.8rem;
+      font-size: clamp(2.15rem, 5vw, 3.7rem);
+      line-height: 1.05;
+      letter-spacing: -0.045em;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--accent);
+    }
+
+    .lead {
+      font-size: 1.12rem;
+      color: var(--muted);
+      max-width: 38rem;
+    }
+
+    .price-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 1.15rem 0 0;
+      background: var(--forest-soft);
+      color: var(--forest);
+      border: 1px solid #c9e4da;
+      border-radius: 999px;
+      padding: 0.42rem 0.9rem;
+      font-size: 0.88rem;
+      font-weight: 800;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin: 1.5rem 0 0.9rem;
+    }
+
+    .hero-note {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0;
+    }
+
+    .hero-card {
+      background: var(--dark);
+      color: #f6f1e8;
+      border-radius: 28px;
+      padding: 1.35rem;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      right: -40px;
+      top: -50px;
+      background: radial-gradient(circle, rgba(232, 165, 75, 0.35), transparent 70%);
+    }
+
+    .hero-card h2 {
+      margin: 0 0 0.35rem;
+      font-size: 1.1rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-card p {
+      margin: 0 0 1rem;
+      color: #c9c2b6;
+      position: relative;
+      z-index: 1;
+    }
+
+    .sheet-mock {
+      position: relative;
+      z-index: 1;
+      background: #1b2230;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .sheet-bar {
+      display: flex;
+      gap: 0.35rem;
+      padding: 0.7rem 0.85rem;
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .sheet-bar i {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #5d6270;
+    }
+    .sheet-bar i:nth-child(1) { background: #e07a5f; }
+    .sheet-bar i:nth-child(2) { background: var(--gold); }
+    .sheet-bar i:nth-child(3) { background: #3d9b84; }
+
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+      padding: 0.85rem;
+    }
+
+    .kpi {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 12px;
+      padding: 0.65rem 0.7rem;
+    }
+
+    .kpi span {
+      display: block;
+      color: #c9c2b6;
+      font-size: 0.72rem;
+    }
+
+    .kpi b {
+      color: var(--gold);
+      font-size: 1.05rem;
+      letter-spacing: -0.03em;
+    }
+
+    .bars {
+      display: flex;
+      align-items: flex-end;
+      gap: 0.4rem;
+      height: 92px;
+      padding: 0 0.85rem 0.95rem;
+    }
+
+    .bars i {
+      flex: 1;
+      border-radius: 7px 7px 2px 2px;
+      background: linear-gradient(180deg, var(--gold), var(--accent));
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.9rem;
+      margin: 2.3rem 0 0.4rem;
+    }
+
+    .stat {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 1.1rem 1.15rem;
+      box-shadow: var(--shadow);
+    }
+
+    .stat b {
+      display: block;
+      font-size: 1.35rem;
+      letter-spacing: -0.04em;
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .section { padding: 4.1rem 0; }
+
+    .section-head {
+      max-width: 42rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .section-head h2 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.7rem, 3vw, 2.4rem);
+      letter-spacing: -0.04em;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .grid-2, .grid-3, .grid-4 {
+      display: grid;
+      gap: 1rem;
+    }
+    .grid-2 { grid-template-columns: repeat(2, 1fr); }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.3rem;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      margin: 0.7rem 0 0.45rem;
+      letter-spacing: -0.03em;
+    }
+
+    .card p { color: var(--muted); margin: 0; }
+
+    .icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: #f7efe4;
+      color: var(--accent);
+    }
+
+    .icon svg { width: 22px; height: 22px; }
+
+    .pain {
+      background: var(--bg-soft);
+      border-block: 1px solid var(--line);
+    }
+
+    .pain .card { background: #fff; }
+
+    .benefit-list {
+      list-style: none;
+      margin: 0.9rem 0 0;
+      padding: 0;
+      display: grid;
+      gap: 0.55rem;
+    }
+
+    .benefit-list li {
+      display: flex;
+      gap: 0.55rem;
+      align-items: flex-start;
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .check {
+      flex: 0 0 22px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--forest-soft);
+      color: var(--forest);
+      display: grid;
+      place-items: center;
+      font-size: 0.78rem;
+      margin-top: 0.12rem;
+    }
+
+    .kit-card {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .mock {
+      border-radius: 16px;
+      min-height: 168px;
+      padding: 1rem;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .mock-sheet {
+      background: linear-gradient(160deg, #10241f, #1d6a58);
+      color: #e8f6f1;
+    }
+
+    .mock-pdf {
+      background: linear-gradient(160deg, #2a2118, #c45c26);
+      color: #fff6ea;
+    }
+
+    .mock-access {
+      background: linear-gradient(160deg, #1b2230, #12161e);
+      color: #f6f1e8;
+    }
+
+    .mock-label {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      opacity: 0.8;
+    }
+
+    .mock h4 {
+      margin: 0.35rem 0 0.7rem;
+      font-size: 1.05rem;
+    }
+
+    .mini-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.78rem;
+    }
+
+    .mini-table th,
+    .mini-table td {
+      text-align: left;
+      padding: 0.28rem 0.35rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .mini-table th { opacity: 0.75; font-weight: 700; }
+
+    .pdf-lines span {
+      display: block;
+      height: 8px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.28);
+      margin: 0.45rem 0;
+    }
+    .pdf-lines span:nth-child(2) { width: 78%; }
+    .pdf-lines span:nth-child(3) { width: 62%; }
+    .pdf-lines span:nth-child(4) { width: 88%; }
+
+    .access-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .access-pills span {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      padding: 0.28rem 0.65rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .feature-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.9rem;
+    }
+
+    .chip {
+      display: inline-flex;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.34rem 0.68rem;
+      border-radius: 999px;
+      background: var(--forest-soft);
+      color: var(--forest);
+    }
+
+    .who-card strong {
+      display: block;
+      margin-bottom: 0.3rem;
+      letter-spacing: -0.02em;
+    }
+
+    .guarantee {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 1.2rem;
+      align-items: center;
+      background: var(--dark);
+      color: #f6f1e8;
+      border-radius: 28px;
+      padding: 1.6rem;
+    }
+
+    .seal {
+      width: 108px;
+      height: 108px;
+      border-radius: 50%;
+      border: 3px solid var(--gold);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: var(--gold);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+    }
+
+    .seal small {
+      display: block;
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #f0d7b0;
+    }
+
+    .guarantee h2 { margin: 0 0 0.4rem; letter-spacing: -0.03em; }
+    .guarantee p { margin: 0; color: #c9c2b6; }
+
+    .calc {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 1.4rem;
+      box-shadow: var(--shadow);
+    }
+
+    .calc label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+
+    .calc input,
+    .calc select {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 0.7rem 0.8rem;
+      font: inherit;
+      background: var(--bg-soft);
+      color: var(--ink);
+      margin-bottom: 0.9rem;
+    }
+
+    .calc-result {
+      background: var(--dark);
+      color: #f6f1e8;
+      border-radius: 20px;
+      padding: 1.2rem;
+    }
+
+    .calc-result p { margin: 0 0 0.7rem; color: #c9c2b6; }
+    .calc-result b {
+      display: block;
+      font-size: 2rem;
+      letter-spacing: -0.04em;
+      color: var(--gold);
+    }
+
+    .faq details {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 0.95rem 1.05rem;
+      margin-bottom: 0.65rem;
+      box-shadow: var(--shadow);
+    }
+
+    .faq summary {
+      cursor: pointer;
+      font-weight: 750;
+      letter-spacing: -0.02em;
+    }
+
+    .faq details p {
+      margin: 0.7rem 0 0;
+      color: var(--muted);
+    }
+
+    .checkout {
+      background: var(--dark);
+      color: #f6f1e8;
+      border-radius: 28px;
+      padding: 1.8rem;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 1.4rem;
+      align-items: center;
+    }
+
+    .checkout h2 { margin: 0 0 0.5rem; letter-spacing: -0.04em; }
+    .checkout p { color: #c9c2b6; margin: 0 0 1rem; }
+
+    .price-xl {
+      font-size: 2.6rem;
+      letter-spacing: -0.05em;
+      margin: 0;
+      color: var(--gold);
+    }
+
+    .price-xl small {
+      font-size: 0.95rem;
+      color: #c9c2b6;
+      font-weight: 600;
+    }
+
+    .checkout-box {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 1.2rem;
+    }
+
+    .checkout-actions {
+      display: grid;
+      gap: 0.65rem;
+      margin-top: 1rem;
+    }
+
+    .site-footer {
+      background: var(--dark);
+      color: #efe8dc;
+      padding: 3rem 0 2rem;
+      margin-top: 2rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .site-footer a {
+      color: #f0d7b0;
+      text-decoration: none;
+    }
+    .site-footer a:hover { color: #fff; }
+
+    .footer-links {
+      display: grid;
+      gap: 0.45rem;
+    }
+
+    .legal {
+      margin-top: 1.6rem;
+      padding-top: 1.3rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      color: #9aa0ad;
+      font-size: 0.88rem;
+    }
+
+    .legal h3 {
+      margin: 0 0 0.4rem;
+      color: #efe8dc;
+      font-size: 0.95rem;
+    }
+
+    .legal p { margin: 0 0 0.7rem; }
+
+    .copyright {
+      margin-top: 1.4rem;
+      color: #9aa0ad;
+      font-size: 0.9rem;
+    }
+
+    .sticky-cta {
+      display: none;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid,
+      .checkout,
+      .calc,
+      .footer-grid,
+      .grid-4,
+      .grid-3,
+      .stats {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero-grid,
+      .checkout,
+      .calc,
+      .footer-grid,
+      .guarantee {
+        grid-template-columns: 1fr;
+      }
+
+      .guarantee { text-align: left; }
+    }
+
+    @media (max-width: 760px) {
+      .menu-btn { display: inline-grid; place-items: center; }
+
+      .nav {
+        display: none;
+        position: absolute;
+        left: 1rem;
+        right: 1rem;
+        top: calc(var(--header) + 0.4rem);
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 0.8rem;
+        flex-direction: column;
+        align-items: stretch;
+        box-shadow: var(--shadow);
+      }
+
+      .nav.open { display: flex; }
+
+      .header-cta { display: none; }
+
+      .stats,
+      .grid-2,
+      .grid-3,
+      .grid-4,
+      .kpi-row {
+        grid-template-columns: 1fr;
+      }
+
+      .hero { padding-top: 2.3rem; }
+
+      .sticky-cta {
+        display: flex;
+        position: sticky;
+        bottom: 0;
+        z-index: 40;
+        padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom));
+        background: rgba(244, 239, 230, 0.94);
+        border-top: 1px solid var(--line);
+        backdrop-filter: blur(12px);
+      }
+
+      .sticky-cta .btn { width: 100%; }
+
+      body { padding-bottom: 0.2rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span>Finance Kit</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a href="#benefits">Benefits</a>
+        <a href="#inside">What’s inside</a>
+        <a href="#who">Who it’s for</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-secondary" href="/">Portfolio</a>
+        <a class="btn btn-primary header-cta" href="#checkout-info">Get the kit — $16</a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">2026 Edition · Excel &amp; Google Sheets</p>
+          <h1>Stop guessing what you can <em>safely spend</em> this month.</h1>
+          <p class="lead">The Freelancer Finance &amp; Tax Kit gives you a 12-month cash-flow dashboard, a client invoice tracker, and a quarterly tax reserve calculator — plus a playbook for irregular income. Built for 1099, self-employed, and international freelancers.</p>
+          <p class="price-badge">$16 One-Time Payment • Instant Digital Download</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary btn-lg" href="#checkout-info">Get Instant Access — $16</a>
+            <a class="btn btn-secondary" href="#inside">See what’s inside</a>
+          </div>
+          <p class="hero-note">Delivered securely via Hotmart. Download immediately after purchase. Lifetime updates included.</p>
+        </div>
+        <aside class="hero-card" aria-hidden="true">
+          <h2>This month at a glance</h2>
+          <p>Cash in, tax reserve, and owner pay — calculated, not guessed.</p>
+          <div class="sheet-mock">
+            <div class="sheet-bar"><i></i><i></i><i></i></div>
+            <div class="kpi-row">
+              <div class="kpi"><span>Collected</span><b>$6,420</b></div>
+              <div class="kpi"><span>Tax reserve</span><b>$1,605</b></div>
+              <div class="kpi"><span>Safe to spend</span><b>$3,180</b></div>
+            </div>
+            <div class="bars">
+              <i style="height:42%"></i>
+              <i style="height:58%"></i>
+              <i style="height:51%"></i>
+              <i style="height:73%"></i>
+              <i style="height:66%"></i>
+              <i style="height:88%"></i>
+              <i style="height:79%"></i>
+            </div>
+          </div>
+        </aside>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>12 months</b><span>Cash-flow dashboard</span></div>
+        <div class="stat"><b>4 currencies</b><span>USD, EUR, GBP, BRL</span></div>
+        <div class="stat"><b>$16</b><span>One-time, no subscription</span></div>
+        <div class="stat"><b>7 days</b><span>Hotmart satisfaction guarantee</span></div>
+      </div>
+    </section>
+
+    <section class="section pain" id="benefits">
+      <div class="wrap">
+      <div class="section-head">
+        <h2>Freelance income is irregular. Your money system does not have to be.</h2>
+        <p>If invoices, personal spending, and tax season currently live in the same fog, this kit gives you a weekly picture you can trust.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V5m0 14h16"/><path d="M8 15v-4m4 4V8m4 7v-6"/></svg>
+          </div>
+          <h3>Stop guessing what you can spend</h3>
+          <p>See collected income, reserved tax, operating costs, and owner pay in one view — so a good month does not become a tight month.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+          </div>
+          <h3>Know your quarterly tax reserve in seconds</h3>
+          <p>Set aside a working reserve for 1099, self-employed, and international freelance income before the money disappears into everyday spending.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M8 15h4"/></svg>
+          </div>
+          <h3>Track every client invoice</h3>
+          <p>Log who owes you, what is overdue, and what has landed. Follow-ups stop depending on memory and scattered notes.</p>
+        </article>
+      </div>
+      <div class="grid-2" style="margin-top:1rem">
+        <article class="card">
+          <h3>From scattered money to a weekly system</h3>
+          <ul class="benefit-list">
+            <li><span class="check" aria-hidden="true">✓</span> Separate business and personal cash without a finance degree</li>
+            <li><span class="check" aria-hidden="true">✓</span> Smooth irregular months with a simple owner-pay formula</li>
+            <li><span class="check" aria-hidden="true">✓</span> Categorize expenses so tax season is a review, not a reconstruction</li>
+            <li><span class="check" aria-hidden="true">✓</span> Price projects and retainers from real profit, not hope</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Try a reserve snapshot</h3>
+          <p>This is a simplified preview of the kit’s quarterly reserve idea. Your workbook uses your actual income, expenses, and chosen reserve rate.</p>
+          <div class="calc" style="margin-top:1rem; box-shadow:none; padding:0; border:0; background:transparent">
+            <div>
+              <label for="income">Collected this quarter</label>
+              <input id="income" type="number" min="0" step="50" value="12000">
+              <label for="rate">Reserve rate</label>
+              <select id="rate">
+                <option value="0.20">20% — lighter reserve</option>
+                <option value="0.25" selected>25% — common starting point</option>
+                <option value="0.30">30% — more conservative</option>
+              </select>
+              <label for="currency">Display currency</label>
+              <select id="currency">
+                <option value="USD">USD — US dollar</option>
+                <option value="EUR">EUR — euro</option>
+                <option value="GBP">GBP — British pound</option>
+                <option value="BRL">BRL — Brazilian real</option>
+              </select>
+            </div>
+            <div class="calc-result">
+              <p>Suggested amount to set aside</p>
+              <b id="reserve-out">$3,000</b>
+              <p id="spend-out" style="margin-top:0.8rem">Remaining after reserve: $9,000 before expenses and owner pay.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="inside">
+      <div class="section-head">
+        <h2>What’s inside the kit</h2>
+        <p>Three pieces that work together: an automated workbook, a practical playbook, and instant access with lifetime updates.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card kit-card">
+          <div class="mock mock-sheet">
+            <div class="mock-label">Workbook preview</div>
+            <h4>Finance &amp; Tax Tracker</h4>
+            <table class="mini-table">
+              <thead><tr><th>Client</th><th>Status</th><th>Amount</th></tr></thead>
+              <tbody>
+                <tr><td>Northline Co.</td><td>Paid</td><td>$1,800</td></tr>
+                <tr><td>Atlas Studio</td><td>Due</td><td>$950</td></tr>
+                <tr><td>Lumen Retail</td><td>Overdue</td><td>$620</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>Automated Freelancer Finance &amp; Tax Tracker</h3>
+            <p>Excel and Google Sheets workbook with formulas already in place. You enter the numbers; the dashboard, reserve, and owner-pay figures update.</p>
+            <div class="feature-chips">
+              <span class="chip">12-month cash flow</span>
+              <span class="chip">Client &amp; invoice tracker</span>
+              <span class="chip">Expense categorizer</span>
+              <span class="chip">Quarterly tax reserve</span>
+              <span class="chip">Profit &amp; owner-pay</span>
+            </div>
+          </div>
+        </article>
+        <article class="card kit-card">
+          <div class="mock mock-pdf">
+            <div class="mock-label">PDF guide</div>
+            <h4>The Freelancer Money Playbook</h4>
+            <div class="pdf-lines">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <div>
+            <h3>The Freelancer Money Playbook (PDF)</h3>
+            <p>A step-by-step system to separate business and personal finances, smooth irregular income, set profitable project and retainer rates, and avoid tax-season surprises.</p>
+            <div class="feature-chips">
+              <span class="chip">Account setup</span>
+              <span class="chip">Irregular income</span>
+              <span class="chip">Rate setting</span>
+              <span class="chip">Tax-season prep</span>
+            </div>
+          </div>
+        </article>
+        <article class="card kit-card">
+          <div class="mock mock-access">
+            <div class="mock-label">After checkout</div>
+            <h4>Download and keep using it</h4>
+            <div class="access-pills">
+              <span>Instant access</span>
+              <span>Lifetime updates</span>
+              <span>Hotmart delivery</span>
+            </div>
+          </div>
+          <div>
+            <h3>Instant Access &amp; Lifetime Updates</h3>
+            <p>Download immediately via Hotmart after purchase. When the 2026 files are improved, you keep access to the updates without paying again.</p>
+            <div class="feature-chips">
+              <span class="chip">No subscription</span>
+              <span class="chip">Works offline in Excel</span>
+              <span class="chip">Sheets in the browser</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="who">
+      <div class="section-head">
+        <h2>Who it’s for</h2>
+        <p>If you invoice clients, get paid on your own schedule, and need a clearer picture of cash and tax, this kit is built for you.</p>
+      </div>
+      <div class="grid-4">
+        <article class="card who-card">
+          <strong>Freelancers</strong>
+          <p>Designers, writers, developers, and specialists juggling several clients and uneven months.</p>
+        </article>
+        <article class="card who-card">
+          <strong>Consultants</strong>
+          <p>Independent advisors who need retainers, project fees, and reserves in one operating picture.</p>
+        </article>
+        <article class="card who-card">
+          <strong>Creators</strong>
+          <p>People earning from clients, products, and platforms who still need a simple cash-flow system.</p>
+        </article>
+        <article class="card who-card">
+          <strong>Remote contractors</strong>
+          <p>1099, self-employed, and international contractors working worldwide in USD, EUR, GBP, or BRL.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="guarantee">
+      <div class="guarantee">
+        <div class="seal" aria-hidden="true">
+          7-day
+          <small>Guarantee</small>
+        </div>
+        <div>
+          <h2>7-day satisfaction guarantee</h2>
+          <p>Hotmart’s standard guarantee gives you 7 days after purchase to request a refund if the kit is not a fit. You can open the files, try the tracker, and decide with the product in hand.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap faq" id="faq">
+      <div class="section-head">
+        <h2>Questions, answered</h2>
+        <p>Compatibility, currency, payment, and delivery — the details that usually block a purchase.</p>
+      </div>
+      <details open>
+        <summary>Does it work in both Excel and Google Sheets?</summary>
+        <p>Yes. The tracker is built for Microsoft Excel and Google Sheets. Open the Excel file directly, or import it into Google Sheets and keep working in the browser.</p>
+      </details>
+      <details>
+        <summary>Which currencies does the kit support?</summary>
+        <p>USD, EUR, GBP, and BRL. Choose the currency you invoice in and keep the dashboard, invoice tracker, and reserve figures consistent.</p>
+      </details>
+      <details>
+        <summary>Is this a one-time payment or a subscription?</summary>
+        <p>One-time payment of $16 USD. There is no monthly fee. Lifetime updates are included with the purchase.</p>
+      </details>
+      <details>
+        <summary>How fast do I get the files?</summary>
+        <p>Instantly. After Hotmart confirms payment, you download the workbook and PDF from your Hotmart account. No shipping, no waiting for a manual send.</p>
+      </details>
+      <details>
+        <summary>Is this tax, legal, or accounting advice?</summary>
+        <p>No. The kit is an organization and planning tool. Tax rules vary by country and situation. Confirm obligations with a qualified professional in your jurisdiction.</p>
+      </details>
+    </section>
+
+    <section class="section wrap" id="checkout-info">
+      <div class="checkout">
+        <div>
+          <p class="eyebrow" style="background:rgba(255,255,255,0.08); border-color:rgba(255,255,255,0.12); color:var(--gold)">Ready when you are</p>
+          <h2>Get the Freelancer Finance &amp; Tax Kit</h2>
+          <p>One workbook. One playbook. A clearer picture of cash, invoices, and quarterly reserves — without a subscription.</p>
+          <p class="price-xl">$16 <small>USD · one-time · instant download</small></p>
+        </div>
+        <div class="checkout-box">
+          <strong>Delivered securely via Hotmart</strong>
+          <p style="margin-top:0.45rem">Checkout, payment, and file delivery run through Hotmart. After purchase you get instant access and the 7-day satisfaction guarantee.</p>
+          <div class="checkout-actions">
+            <a class="btn btn-primary btn-lg" href="mailto:navyfen43@mail.grokbot.com?subject=Freelancer%20Finance%20Kit%20Inquiry">Get Instant Access — $16</a>
+            <a class="btn btn-secondary" href="mailto:navyfen43@mail.grokbot.com?subject=Freelancer%20Finance%20Kit%20Inquiry">Ask a question first</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="sticky-cta">
+    <a class="btn btn-primary btn-lg" href="#checkout-info">Get Instant Access — $16</a>
+  </div>
+
+  <footer class="site-footer" id="support">
+    <div class="wrap footer-grid">
+      <div>
+        <h2>Natan Peres de Oliveira</h2>
+        <p>Creator of the Freelancer Finance &amp; Tax Kit (2026 Edition). Practical spreadsheet systems for people who invoice their own work.</p>
+        <p><a href="/">Back to the main portfolio</a></p>
+      </div>
+      <div class="footer-links">
+        <strong>Support</strong>
+        <a href="mailto:navyfen43@mail.grokbot.com">navyfen43@mail.grokbot.com</a>
+        <a href="mailto:navyfen43@mail.grokbot.com?subject=Freelancer%20Finance%20Kit%20Inquiry">Product inquiry</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-links">
+        <strong>On this page</strong>
+        <a href="#inside">What’s inside</a>
+        <a href="#guarantee">7-day guarantee</a>
+        <a href="#checkout-info">Checkout info</a>
+        <a href="#privacy">Privacy &amp; terms</a>
+      </div>
+    </div>
+    <div class="wrap legal" id="privacy">
+      <h3>Privacy Policy summary</h3>
+      <p>This sales page does not collect payment details. If you buy, Hotmart processes checkout and delivery under its own privacy policy. If you email support, your message is used only to answer that inquiry. This page does not sell personal data.</p>
+      <h3>Terms summary</h3>
+      <p>The kit is a digital download for personal business use. It is not tax, legal, or accounting advice. Files are delivered through Hotmart after payment. Hotmart’s 7-day satisfaction guarantee applies to eligible purchases. For product questions, contact navyfen43@mail.grokbot.com.</p>
+    </div>
+    <div class="wrap copyright">© <span id="year">2026</span> Natan Peres de Oliveira. Freelancer Finance &amp; Tax Kit. Hosted on GitHub Pages.</div>
+  </footer>
+
+  <script>
+    (function () {
+      var nav = document.getElementById("site-nav");
+      var menuBtn = document.getElementById("menu-btn");
+      var income = document.getElementById("income");
+      var rate = document.getElementById("rate");
+      var currency = document.getElementById("currency");
+      var reserveOut = document.getElementById("reserve-out");
+      var spendOut = document.getElementById("spend-out");
+      var year = document.getElementById("year");
+
+      year.textContent = String(new Date().getFullYear());
+
+      menuBtn.addEventListener("click", function () {
+        var open = nav.classList.toggle("open");
+        menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      });
+
+      nav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          nav.classList.remove("open");
+          menuBtn.setAttribute("aria-expanded", "false");
+          menuBtn.setAttribute("aria-label", "Open menu");
+        });
+      });
+
+      function formatMoney(amount, code) {
+        try {
+          return new Intl.NumberFormat("en-US", {
+            style: "currency",
+            currency: code,
+            maximumFractionDigits: 0
+          }).format(amount);
+        } catch (err) {
+          return code + " " + Math.round(amount);
+        }
+      }
+
+      function updateReserve() {
+        var collected = Math.max(0, Number(income.value) || 0);
+        var reserveRate = Number(rate.value) || 0;
+        var code = currency.value;
+        var reserved = collected * reserveRate;
+        var remaining = collected - reserved;
+        reserveOut.textContent = formatMoney(reserved, code);
+        spendOut.textContent = "Remaining after reserve: " + formatMoney(remaining, code) + " before expenses and owner pay.";
+      }
+
+      income.addEventListener("input", updateReserve);
+      rate.addEventListener("change", updateReserve);
+      currency.addEventListener("change", updateReserve);
+      updateReserve();
+    })();
+  </script>
+</body>
+</html>
