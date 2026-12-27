@@ -706,6 +706,10 @@
     .checkout p { color: #c9c2b6; margin: 0 0 1rem; }
 
     .price-xl {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.2rem 0.55rem;
       font-size: 2.6rem;
       letter-spacing: -0.05em;
       margin: 0;
@@ -713,8 +717,6 @@
     }
 
     .price-xl small {
-      display: inline-block;
-      margin-left: 0.4rem;
       font-size: 0.95rem;
       color: #c9c2b6;
       font-weight: 600;
@@ -849,11 +851,15 @@
         background: rgba(244, 239, 230, 0.94);
         border-top: 1px solid var(--line);
         backdrop-filter: blur(12px);
+        transform: translateY(110%);
+        transition: transform 0.2s ease;
       }
+
+      .sticky-cta.is-visible { transform: translateY(0); }
 
       .sticky-cta .btn { width: 100%; }
 
-      body { padding-bottom: 5.6rem; }
+      .site-footer { padding-bottom: calc(5.6rem + 1.2rem); }
 
       .hero { padding-bottom: 1.4rem; }
     }
@@ -1244,6 +1250,27 @@
       rate.addEventListener("change", updateReserve);
       currency.addEventListener("change", updateReserve);
       updateReserve();
+
+      var sticky = document.querySelector(".sticky-cta");
+      var hero = document.getElementById("top");
+      var checkout = document.getElementById("checkout-info");
+      if (sticky && hero && checkout && "IntersectionObserver" in window) {
+        var heroVisible = true;
+        var checkoutVisible = false;
+        function syncSticky() {
+          sticky.classList.toggle("is-visible", !heroVisible && !checkoutVisible);
+        }
+        var stickyObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.target === hero) heroVisible = entry.isIntersecting;
+            if (entry.target === checkout) checkoutVisible = entry.isIntersecting;
+          });
+          syncSticky();
+        }, { threshold: 0.18 });
+        stickyObserver.observe(hero);
+        stickyObserver.observe(checkout);
+        syncSticky();
+      }
     })();
   </script>
 </body>
