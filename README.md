@@ -27,10 +27,19 @@ This repository is the source for my GitHub Pages portfolio. The site is a zero-
 
 ### Digital products
 
+Product vitrine: [https://natancolportagem27-hue.github.io/produtos/](https://natancolportagem27-hue.github.io/produtos/)
+
+**Kit Planejamento Financeiro 2027** — automated 2027 planner plus Zero Debts method.
+
+- Hotmart: [https://pay.hotmart.com/L109216132U](https://pay.hotmart.com/L109216132U)
+- Kiwify: [https://pay.kiwify.com.br/oLb0sbE](https://pay.kiwify.com.br/oLb0sbE)
+
 **Kit Controle Financeiro MEI** — a practical finance kit for Brazilian MEI operators.
 
-- Hotmart: [https://go.hotmart.com/S109207209V](https://go.hotmart.com/S109207209V)
+- Hotmart: [https://pay.hotmart.com/S109207209V?off=nzch03od&checkoutMode=10](https://pay.hotmart.com/S109207209V?off=nzch03od&checkoutMode=10)
 - Kiwify: [https://pay.kiwify.com.br/1IpyVDS](https://pay.kiwify.com.br/1IpyVDS)
+
+**Freelancer Finance & Tax Kit (2026 Edition)** — English sales page at [https://natancolportagem27-hue.github.io/freelancer-finance-kit/](https://natancolportagem27-hue.github.io/freelancer-finance-kit/). Checkout: [https://pay.hotmart.com/C109207879G](https://pay.hotmart.com/C109207879G)
 
 ### Live interactive demos
 
@@ -76,10 +85,19 @@ Este repositório é a fonte do meu portfólio no GitHub Pages. O site é um pro
 
 ### Produtos digitais
 
+Vitrine: [https://natancolportagem27-hue.github.io/produtos/](https://natancolportagem27-hue.github.io/produtos/)
+
+**Kit Planejamento Financeiro 2027** — planilha automática + Método Zero Dívidas.
+
+- Hotmart: [https://pay.hotmart.com/L109216132U](https://pay.hotmart.com/L109216132U)
+- Kiwify: [https://pay.kiwify.com.br/oLb0sbE](https://pay.kiwify.com.br/oLb0sbE)
+
 **Kit Controle Financeiro MEI** — kit prático de finanças para quem opera como MEI.
 
-- Hotmart: [https://go.hotmart.com/S109207209V](https://go.hotmart.com/S109207209V)
+- Hotmart: [https://pay.hotmart.com/S109207209V?off=nzch03od&checkoutMode=10](https://pay.hotmart.com/S109207209V?off=nzch03od&checkoutMode=10)
 - Kiwify: [https://pay.kiwify.com.br/1IpyVDS](https://pay.kiwify.com.br/1IpyVDS)
+
+**Freelancer Finance & Tax Kit (2026 Edition)** — página de vendas em inglês: [https://natancolportagem27-hue.github.io/freelancer-finance-kit/](https://natancolportagem27-hue.github.io/freelancer-finance-kit/). Checkout: [https://pay.hotmart.com/C109207879G](https://pay.hotmart.com/C109207879G)
 
 ### Demos interativas ao vivo
 
